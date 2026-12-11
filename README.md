@@ -1,16 +1,68 @@
-# React + Vite
+# DineFlow – Restaurant Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+DineFlow is a simple web-based restaurant management application built using React.js. It helps manage food menus, customer orders, billing, and sales information through an easy-to-use dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard:** View total revenue, orders, customers, and popular food items.
+- **Menu Management:** Add, search, and delete food items.
+- **Order Management:** Create customer orders, calculate totals, and update order status.
+- **Billing:** Generate bills with a 5% tax calculation and print them.
+- **Sales Summary:** View revenue statistics and sales charts.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- LocalStorage
+- Recharts
+- Lucide React
+- Vite
 
-## Expanding the Oxlint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd dineflow
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Data Storage
+
+DineFlow uses browser LocalStorage to save menu items and orders, allowing data to remain available after refreshing the page in the same browser.
+
+## Future Improvements
+
+- Backend integration
+- User authentication
+- Online payment integration
+- Inventory tracking
+
+## Author
+
+**Srilatha Mullamuri**
+
+- GitHub: https://github.com/Srilatha-1232
+- LinkedIn: https://linkedin.com/in/srilatha-mullamuri
